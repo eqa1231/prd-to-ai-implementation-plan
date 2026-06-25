@@ -1,0 +1,32 @@
+{
+  "name": "prd-ai-workflow",
+  "version": "0.1.0",
+  "description": "Personal Codex plugin for turning PRDs into AI-executable implementation plans.",
+  "author": {
+    "name": "Tanikawa"
+  },
+  "skills": "./skills/",
+  "keywords": [
+    "prd",
+    "ddd",
+    "vuexy",
+    "implementation-plan",
+    "task-card",
+    "ai-workflow"
+  ],
+  "interface": {
+    "displayName": "PRD AI Workflow",
+    "shortDescription": "Turn PRDs into AI-ready engineering task cards.",
+    "longDescription": "Personal Codex plugin for PRD implementation workflows. It converts PRDs, delivery lists, and module scopes into traceable implementation plans, architecture designs for common technology stacks, frontend/backend implementation plans, and AI-executable task cards.",
+    "developerName": "Tanikawa",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Plan",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use $prd-to-ai-implementation-plan for this PRD directory."
+    ]
+  }
+}
